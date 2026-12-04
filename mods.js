@@ -599,8 +599,13 @@ and fixes many issues that EAA had when being combined with other maps -
     author: "Vern37",
     images: ["images/euroadnet-promods-fix/01.png"],
     description: `<p>Load order:</p><p>EuRoadNet ProMods Fix</p><p>ProMods Files</p><p>EuRoadNet</p>`,
-    etsCompat: "1.60",
+    etsCompat: "1.62",
     downloads: [
+      {
+        label: "Download v1.62",
+        url: "https://mods.to/n8g76b1340629d2cd/",
+        changelog: "<p><strong>v1.62</strong></p><ul><li>Updated to 1.62</li><li>Austria and Swiss cities from EuRoadNet merged (hello surry)</li></ul>"
+      },
       {
         label: "Download v1.60",
         url: "https://modsfire.com/o6z9h5Sz35cZI0L/",
