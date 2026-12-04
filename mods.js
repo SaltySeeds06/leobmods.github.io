@@ -604,7 +604,7 @@ and fixes many issues that EAA had when being combined with other maps -
       {
         label: "Download v1.62",
         url: "https://mods.to/n8g76b1340629d2cd/",
-        changelog: "<p><strong>v1.62</strong></p><ul><li>Updated to 1.62</li><li>Austria and Swiss cities from EuRoadNet merged (hello surry)</li></ul>"
+        changelog: "<p><strong>v1.62</strong></p><ul><li>Updated to 1.62</li><li>Austria and Swiss cities from EuRoadNet merged</li></ul>"
       },
       {
         label: "Download v1.60",
