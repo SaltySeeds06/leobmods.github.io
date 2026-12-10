@@ -290,6 +290,11 @@ and fixes many issues that EAA had when being combined with other maps -
     etsCompat: "1.62",
     downloads: [
       {
+        label: "Download v3.3b",
+        url: "https://mods.to/hvjl6b1b0245922d8",
+        changelog: "<p><strong>v3.3b for 1.62</strong></p><p>Fixed compatibility with EAA 1.62 v2</p>"
+      },
+      {
         label: "Download v3.3a",
         url: "https://mods.to/xt7F6b02224333e35",
         changelog: "<p><strong>v3.3a for 1.62</strong></p><p>Rescaled more of EAA Brazil, special thanks and credit to Simón Mercosur!, and integrated and merged Heart of Brazil (former EAA Rescaled Addon)</p>"
