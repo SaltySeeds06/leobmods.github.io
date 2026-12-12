@@ -290,6 +290,11 @@ and fixes many issues that EAA had when being combined with other maps -
     etsCompat: "1.62",
     downloads: [
       {
+        label: "Download v3.4",
+        url: "https://mods.to/Y44Y6b1c8f523f8ed",
+        changelog: "<p><strong>v3.4 for 1.62</strong></p><p>Rescaled and merged more of EAA (credit Simón Mercosur!), Fixed many reported bugs</p>"
+      },
+      {
         label: "Download v3.3b",
         url: "https://mods.to/hvjl6b1b0245922d8",
         changelog: "<p><strong>v3.3b for 1.62</strong></p><p>Fixed compatibility with EAA 1.62 v2</p>"
