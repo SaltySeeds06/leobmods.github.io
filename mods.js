@@ -634,6 +634,11 @@ and fixes many issues that EAA had when being combined with other maps -
     etsCompat: "1.62",
     downloads: [
       {
+        label: "Download v1.62.2",
+        url: "https://mods.to/DHrK6b202446c8a6d/",
+        changelog: "<p><strong>v1.62.2</strong></p><ul><li>Updated for new Panamerica version</li></ul>"
+      },
+      {
         label: "Download v1.62.1",
         url: "https://mods.to/TzQe6b11b60037ef2/",
         changelog: "<p><strong>v1.62.1</strong></p><ul><li>Updated for new Panamerica version</li></ul>"
