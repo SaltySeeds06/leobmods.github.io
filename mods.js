@@ -561,6 +561,23 @@ and fixes many issues that EAA had when being combined with other maps -
   },
 
   {
+    id: "trans-siberian-truckway-the-eastern-steppe-rc",
+    title: "Trans-Siberian Truckway - The Eastern Steppe RC",
+    category: "Fixes & RCs",
+    author: "kwigdulah, ВЛАДЕЛЕЦ ДРУГ",
+    images: ["images/trans-siberian-truckway/01.png"],
+    description: `<p>Load order:</p><p>TST Amur RC</p><p>Amur Map</p><p>Trans-Siberian Truckway</p>`,
+    etsCompat: "1.62",
+    downloads: [
+      {
+        label: "Download v3.6",
+        url: "https://mods.to/IOd96b22aea742c0f/",
+        changelog: "<p><strong>v3.6</strong></p><ul><li>Initial Release</li></ul>"
+      }
+    ],
+  },
+
+  {
     id: "riw-maghreb-rc",
     title: "RIW PM Maghreb RC",
     category: "Fixes & RCs",
