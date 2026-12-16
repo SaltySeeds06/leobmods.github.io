@@ -566,7 +566,7 @@ and fixes many issues that EAA had when being combined with other maps -
     category: "Fixes & RCs",
     author: "kwigdulah, ВЛАДЕЛЕЦ ДРУГ",
     images: ["images/trans-siberian-truckway/01.png"],
-    description: `<p>Load order:</p><p>TST Eastern Steppe RC</p><p>The Eastern Steppe</p><p>Trans-Siberian Truckway</p>`,
+    description: `<p>Load order:</p><p>TST Eastern Steppe RC</p><p>The Eastern Steppe</p><p>Trans-Siberian Truckway</p><p>If using the TDR compatible version put it above the TST TDR RC</p>`,
     etsCompat: "1.62",
     downloads: [
       {
