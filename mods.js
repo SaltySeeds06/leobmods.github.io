@@ -566,12 +566,12 @@ and fixes many issues that EAA had when being combined with other maps -
     category: "Fixes & RCs",
     author: "kwigdulah, ВЛАДЕЛЕЦ ДРУГ",
     images: ["images/trans-siberian-truckway/01.png"],
-    description: `<p>Load order:</p><p>TST Amur RC</p><p>Amur Map</p><p>Trans-Siberian Truckway</p>`,
+    description: `<p>Load order:</p><p>TST Eastern Steppe RC</p><p>The Eastern Steppe</p><p>Trans-Siberian Truckway</p>`,
     etsCompat: "1.62",
     downloads: [
       {
         label: "Download v3.6",
-        url: "https://mods.to/IOd96b22aea742c0f/",
+        url: "https://mods.to/NwKQ6b22afb6df9c0/",
         changelog: "<p><strong>v3.6</strong></p><ul><li>Initial Release</li></ul>"
       }
     ],
